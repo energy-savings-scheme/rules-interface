@@ -12,6 +12,7 @@ jobs:
       run-deploy: false
       upload-report-github: true
       github-report-dir: 'auto-test-result/DEV/'
+      excel-test-path: /home/azureuser/data-dev.xlsx
     secrets: 
       REACT_APP_OPENFISCA_BASE_URL: ${{ secrets.REACT_APP_OPENFISCA_BASE_URL_DEV }}
       REACT_APP_API_BASE_URL: ${{ secrets.REACT_APP_API_BASE_URL_DEV }}
