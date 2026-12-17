@@ -195,8 +195,8 @@ export default function CertificateEstimatorWH(props) {
     const payload = {
       buildings: {
         building_1: {
-          WH1_F16_electric_PDRSAug24_PDRS__postcode: { '2023-01-01': postcode },
-          WH1_F16_electric_PDRSAug24_get_HP_zone_by_BCA_climate_zone: { '2023-01-01': null },
+          F16_electric_PDRSDec24_PDRS__postcode: { '2023-01-01': postcode },
+          F16_electric_PDRSDec24_PDRS_get_HP_zone_by_BCA_climate_zone: { '2023-01-01': null },
         },
       },
       persons: {
@@ -208,7 +208,7 @@ export default function CertificateEstimatorWH(props) {
       .then((res) => {
         var result =
           res.data.buildings.building_1[
-            'WH1_F16_electric_PDRSAug24_get_HP_zone_by_BCA_climate_zone'
+            'F16_electric_PDRSDec24_PDRS_get_HP_zone_by_BCA_climate_zone'
           ]['2023-01-01'];
         setZone(result);
       })
