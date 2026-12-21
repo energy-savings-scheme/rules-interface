@@ -3,9 +3,8 @@ name: Automated Tests on PROD
 on:
   workflow_dispatch:
   schedule:
-    # 5:00 AM every Monday in Sydney
-    - cron: '0 5 * * 1'
-      timezone: 'Australia/Sydney'
+    # Every Sunday 12:38 UTC = 1h23m after registry scrape (11:15 UTC)
+    - cron: '38 12 * * 0'
 
 jobs:
   test:
